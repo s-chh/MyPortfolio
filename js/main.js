@@ -51,17 +51,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (typedEl) {
         if (prefersReducedMotion || typeof Typed === 'undefined') {
-            typedEl.textContent = 'Machine Learning Scientist';
+            typedEl.textContent = 'Machine Learning Scientist @ Wayfair';
         } else {
             new Typed('.typed', {
                 strings: [
-                    'Machine Learning Scientist',
-                    'PhD Graduate',
-                    'Computer Vision Researcher',
+                    'Machine Learning Scientist @ Wayfair',
+                    'PhD in Computer Science · ASU',
+                    'Personalization · Recommendation Systems',
                 ],
-                typeSpeed: 70,
-                backSpeed: 50,
-                backDelay: 2000,
+                typeSpeed: 35,
+                backSpeed: 25,
+                backDelay: 1500,
                 loop: true,
             });
         }
