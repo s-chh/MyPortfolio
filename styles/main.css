@@ -1051,8 +1051,6 @@ a.timeline-item {
     border: var(--card-border);
     padding: 1.2rem;
     margin-top: 0.5rem;
-    max-height: calc(100vh - var(--navbar-height) - 3.5rem);
-    overflow-y: auto;
     width: 100%;
 }
 
@@ -1090,6 +1088,12 @@ a.timeline-item {
 
 .news-timeline {
     position: relative;
+    max-height: 26rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 0.35rem;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(26, 35, 126, 0.35) transparent;
 }
 
 .news-timeline::before {
@@ -1458,10 +1462,13 @@ a.timeline-item {
 
     .news-updates {
         position: static;
-        max-height: none;
         margin-top: 0;
         margin-bottom: 0;
         width: 100%;
+    }
+
+    .news-timeline {
+        max-height: 22rem;
     }
 
     main {
