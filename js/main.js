@@ -59,9 +59,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     'PhD in Computer Science · ASU',
                     'Personalization · Recommendation Systems',
                 ],
-                typeSpeed: 35,
-                backSpeed: 25,
-                backDelay: 1500,
+                typeSpeed: 15,
+                backSpeed: 10,
+                backDelay: 900,
                 loop: true,
             });
         }
